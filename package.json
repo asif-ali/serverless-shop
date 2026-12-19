@@ -1,17 +1,16 @@
 {
   "name": "serverless-shop",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A small e-commerce back end in Node.js, growing into a serverless AWS platform.",
   "scripts": {
     "test": "vitest run"
   },
   "repository": {
     "type": "git",
-    "url": "git@github-personal:asif-ali/serverless-shop.git"
+    "url": "https://github.com/asif-ali/serverless-shop.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Asif Ali",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
